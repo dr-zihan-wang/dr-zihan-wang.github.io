@@ -12,18 +12,17 @@ calendar: false
 
 <hr>
 
-<h3 style="font-weight: bold; margin-top: 2rem;">Lectures taught at University of Sussex Business School</h3>
+<h3 style="font-weight: bold; margin-top: 2rem;">Lectures taught at University of Sussex Business School (Science Policy Research Unit)</h3>
 
 <ul class="bibliography">
 <li>
-<div class="title"><em>Artificial Intelligence & Global Digital Policies</em> (PG 1st Year)</div>
-<div class="author">SPRU, University of Sussex Business School, 2026</div>
+<div class="title"><em>Artificial Intelligence &amp; Global Digital Policies</em> (PG 1st Year), 2026</div>
 </li>
 </ul>
 
 <hr>
 
-<h3 style="font-weight: bold; margin-top: 2rem;">Lectures taught at University of Bath School of Management</h3>
+<h3 style="font-weight: bold; margin-top: 2rem;">Lectures taught at University of Bath (School of Management)</h3>
 
 <ul class="bibliography">
 <li>
@@ -50,7 +49,7 @@ calendar: false
 
 <hr>
 
-<h3 style="font-weight: bold; margin-top: 2rem;">Seminars taught at University of Bath School of Management</h3>
+<h3 style="font-weight: bold; margin-top: 2rem;">Seminars taught at University of Bath (School of Management)</h3>
 
 <ul class="bibliography">
 <li>
@@ -65,16 +64,14 @@ calendar: false
 
 <hr>
 
-<h3 style="font-weight: bold; margin-top: 2rem;">Seminars taught at Fudan University School of Economics</h3>
+<h3 style="font-weight: bold; margin-top: 2rem;">Seminars taught at Fudan University (School of Economics)</h3>
 
 <ul class="bibliography">
 <li>
-<div class="title"><em>International Economics</em> (PG 1st Year)</div>
-<div class="author">Fudan University, School of Economics, 2018</div>
+<div class="title"><em>International Economics</em> (PG 1st Year), 2018</div>
 </li>
 <li>
-<div class="title"><em>Economics and Economic Policy</em> (PG 1st Year)</div>
-<div class="author">Fudan University, School of Economics, 2018</div>
+<div class="title"><em>Economics and Economic Policy</em> (PG 1st Year), 2018</div>
 </li>
 </ul>
 
