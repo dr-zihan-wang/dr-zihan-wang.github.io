@@ -3,7 +3,7 @@ layout: page
 permalink: /blog/
 title: Blogs
 nav: true
-nav_order: 1
+nav_order: 9
 pagination:
   enabled: true
   collection: posts
