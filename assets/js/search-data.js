@@ -16,8 +16,8 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "nav-my-teaching",
-          title: "My Teaching",
+        },{id: "nav-teaching",
+          title: "Teaching",
           description: "I have delivered lectures and seminars in Business Economics, International Business, and Innovation Policy across institutions in the UK and China.",
           section: "Navigation",
           handler: () => {
