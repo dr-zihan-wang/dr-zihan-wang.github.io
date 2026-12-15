@@ -37,7 +37,7 @@ latest_posts:
 
 <p>Methodologically, my research is primarily quantitative, using large-scale datasets including online job postings, LinkedIn employment histories, BACS transactions (bank transfers) and questionnaires. I am also developing mixed-method and qualitative approaches.</p>
 
-<p>Before joining the University of Sussex Business School in 2025, I completed my PhD in Economic Geography at the School of Management, University of Bath (2022–2025). I also hold an MSc in Finance from Fudan University (2018–2020), a BSc in Economics (2014–2018), and a BA in Modern Languages from Wuhan University (2015–2018).</p>
+<p>Before joining the University of Sussex Business School in 2025, I completed my PhD in Management at the School of Management, University of Bath (2022–2025). I also hold an MSc in Finance from Fudan University (2018–2020), a BSc in Economics (2014–2018), and a BA in Modern Languages from Wuhan University (2015–2018).</p>
 
 <p>Prior to academia, I gained two years of industry experience as a Senior Consulting Analyst at Accenture (2020–2022).</p>
 
