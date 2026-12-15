@@ -48,10 +48,10 @@ calendar: false
 
 <ul class="bibliography">
 <li>
-<div class="title"><em>Macroeconomics</em> (UG 2nd Year), 2024-2025</div>
+<div class="title"><em>Business in its Economic Context</em> (UG 2nd Year), 2024-2025</div>
 </li>
 <li>
-<div class="title"><em>Introductory Economics</em> (UG 1st Year), 2023-2025</div>
+<div class="title"><em>Business Economics</em> (UG 1st Year), 2023-2025</div>
 </li>
 </ul>
 
@@ -64,7 +64,7 @@ calendar: false
 <div class="title"><em>International Economics</em> (PG 1st Year), 2018</div>
 </li>
 <li>
-<div class="title"><em>Economics and Economic Policy</em> (PG 1st Year), 2018</div>
+<div class="title"><em>Innovation Policy and the Economy</em> (PG 1st Year), 2018</div>
 </li>
 </ul>
 
