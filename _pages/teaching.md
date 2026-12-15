@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /teaching/
-title: My Teaching
+title: Teaching
 description: I have delivered lectures and seminars in Business Economics, International Business, and Innovation Policy across institutions in the UK and China.
 nav: true
 nav_order: 6
